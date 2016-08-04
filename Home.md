@@ -27,8 +27,8 @@ In many cases, your code may be as simple as follows (C# example):
             .Where(c => c.CustomerId == 123)
             .ToCommand();
 
-        // List<T> of customer entities:
-        var results = context.Query<Customer>(query);
+        // List<Customer>:
+        var results = context.Query(query);
     }
 
 Teaq expresses design opinions regarding data access, in part as a reaction to real production performance and anti-pattern design issues using Entity Framework (v5):
