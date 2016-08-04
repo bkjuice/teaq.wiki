@@ -6,7 +6,7 @@
 
 Teaq offers a means to arbitrarily map .NET classes to relational data. There are 4 distinct layers to the Teaq library that can be used together or independently, depending on your use case:
 
-* [Object Materialization] - Build my object from a data reader
+* [[Object Materialization]] - Build my object from a data reader
 * [Model Definition and Query Building] - Generate queries based on DTO's or domain objects
 * [Query Execution and Query Batching] - Execute queries individually or in batches
 * [Key Generation]  - Generate keys that are RDBMS friendly (GUIDs, Snowflakes, Sequences)
