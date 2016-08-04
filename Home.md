@@ -14,6 +14,23 @@ Teaq offers a means to arbitrarily map .NET classes to relational data. There ar
 
 The design allows for using its parts in any combination.
 
+In many cases, your code may be as simple as follows (C# example):
+
+    var connectionString = "...";
+    
+    // Build a simple query using the fluent interface then execute it:
+    using (var context = Repository.BuildContext(connectionString))
+    {
+        var query = Repository.Default
+            .ForEntity<Customer>()
+            .BuildSelect()
+            .Where(c => c.CustomerId == 123)
+            .ToCommand();
+
+        // List<T> of customer entities:
+        var results = context.Query<Customer>(query);
+    }
+
 Teaq expresses design opinions regarding data access, in part as a reaction to real production performance and anti-pattern design issues using Entity Framework (v5):
 
 * Complex queries should be written using SQL. 
