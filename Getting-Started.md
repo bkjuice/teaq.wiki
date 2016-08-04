@@ -14,7 +14,7 @@ Once you have imported the Teaq namespace, use the _Repository_ static class as 
 
 <img src="https://github.com/bkjuice/teaq/raw/master/docs/images/Repository-Intellisense.png" alt="Repository Intellisense"/>
 
-In most scenarios, you will care about three members: _Default_, _BuildModel_ and _BuildContext_. _Default_ and _BuildModel_ represent the ability to define data to property mappings, and _BuildContext_ allows access to the underlying database.
+In most scenarios, you will care about three members: _Default_, _BuildModel_ and _BuildContext_. _Default_ and _BuildModel_ represent the ability to define data to DTO mappings, and _BuildContext_ allows access to the underlying database.
 
 # EXAMPLES COMING SOON
 
