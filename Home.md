@@ -16,20 +16,7 @@ The design allows for using its parts in any combination.
 
 In many cases, your code may be as simple as follows (C# example):
 
-    var connectionString = "...";
-    
-    // Build a simple query using the fluent interface then execute it:
-    using (var context = Repository.BuildContext(connectionString))
-    {
-        var query = Repository.Default
-            .ForEntity<Customer>()
-            .BuildSelect()
-            .Where(c => c.CustomerId == 123)
-            .ToCommand();
-
-        // List<Customer>:
-        var results = context.Query(query);
-    }
+<img src="https://github.com/bkjuice/teaq/raw/master/docs/images/simple-usage.JPG" alt="Simple Usage"/>
 
 Teaq expresses design opinions regarding data access, in part as a reaction to real production performance and anti-pattern design issues using Entity Framework (v5):
 
