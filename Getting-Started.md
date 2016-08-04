@@ -1,14 +1,16 @@
 ## Getting Started
 
-First have modeled your relational schema. To use Teaq, build corresponding PONOs (Plain Old .NET Objects) that will be your [**D**ata **T**ransfer **O**bjects](http://martinfowler.com/eaaCatalog/dataTransferObject.html). These objects should be simple classes containing public properties that represent columns that will be returned in query results, or table names if inserting, updating or deleting. Ideally, the column names match property names exactly, but they don't have to. The data types should match however. You can build a variety of DTO's for any scenario (e.g. "_CustomerSearchResult_" and "_CustomerToInsert_" can be defined according to very different search and insert requirements). These classes can collaborate or be completely independent; this is up to you.
+First, have modeled your relational schema. In most cases, this is done, often to the dismay of the current development team. Such is life.
+
+To use Teaq, build PONOs (**P**lain **O**ld .**N**ET **O**bjects) that will be your [**D**ata **T**ransfer **O**bjects](http://martinfowler.com/eaaCatalog/dataTransferObject.html). These objects should be simple classes with public properties that represent the data you wish to use. Ideally, the property names match column names exactly, but they don't have to. The data types should match however. You can build a variety of DTO's for any scenario. For example, "_CustomerSearchResult_", "_Customer_" and "_CustomerToInsert_" can be defined according to very different search, read and insert requirements. These classes can collaborate or be completely independent; it is up to you to decide what matters to your application architecture.
 
 DTO's:
 * must expose a default constructor
-* should expose public properties that will convey the relational data
+* should expose public properties that will convey data as a supported data type (more on this later)
+* must represent nullability on primitive types that can be null (be cognizant of outer joins)
 * may contain values, collections or methods used by your code; Teaq will be indifferent
- 
 
-Once you have imported the Teaq namespace using the appropriate directive for the .NET language of your choice, use the _Repository_ static class as your entry point:
+Once you have imported the Teaq namespace, use the _Repository_ static class as your entry point:
 
 <img src="https://github.com/bkjuice/teaq/raw/master/docs/images/Repository-Intellisense.png" alt="Repository Intellisense"/>
 
