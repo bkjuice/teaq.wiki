@@ -4,7 +4,14 @@
 
 ***
 
-Teaq offers a means to arbitrarily map classes to relational data. The design of this API allows for using its parts in any combination. You can opt to use fluent query comprehension with expressions, object materialization, and query batching together, or independently.
+Teaq offers a means to arbitrarily map .NET classes to relational data. There are 4 distinct layers to the Teaq library that can be used together or independently, depending on your use case:
+
+* [Object Materialization] - Build my POCO from an open connection or data reader
+* [Model Definition and Query Building] - Generate queries based on DTO's or domain objects
+* [Query Execution and Query Batching] - Execute queries individually or in batches
+* [Key Generation]  - Generate keys that are RDBMS friendly (GUIDs, Snowflakes, Sequences)
+
+The design allows for using its parts in any combination.
 
 Teaq expresses design opinions regarding data access, in part as a reaction to real production performance and anti-pattern design issues using Entity Framework (v5):
 
@@ -17,10 +24,4 @@ Teaq expresses design opinions regarding data access, in part as a reaction to r
 * Pluggable data providers are cool, but in practice, teams tend to fix themselves on a single RDBMS and focus their skills accordingly. Teaq focuses on integrating SQL Server and doesn't bother with abstracting for different underlying data stores.
 On the last point above, the underlying ADO.NET API's do offer some abstractions and these abstractions are used to improve the internal test-ability of the framework. However, there is no design intent to fully support and test for other ADO.NET providers at this time. This might be an interesting area for future contribution.
 
-There are 4 distinct layers to the Teaq library that can be used together or independently, depending on your use case:
-
-* [Object Materialization] - Build my POCO from an open connection or data reader
-* [Model Definition and Query Building] - Generate queries based on DTO's or domain objects
-* [Query Execution and Query Batching] - Execute queries individually or in batches
-* [Key Generation]  - Generate keys that are RDBMS friendly (GUIDs, Snowflakes, Sequences)
 
