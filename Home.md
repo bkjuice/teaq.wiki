@@ -16,7 +16,7 @@ The design allows for using its parts in any combination.
 
 In many cases, your code may be as simple as follows (C# example):
 
-<img src="https://github.com/bkjuice/teaq/raw/master/docs/images/simple-usage.JPG" alt="Simple Usage"/>
+<img src="https://github.com/bkjuice/teaq/raw/master/docs/images/Simple-Usage.PNG" alt="Simple Usage"/>
 
 Teaq expresses design opinions regarding data access, in part as a reaction to real production performance and anti-pattern design issues using Entity Framework (v5):
 
