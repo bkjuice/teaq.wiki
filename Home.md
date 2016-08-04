@@ -22,6 +22,7 @@ Teaq expresses design opinions regarding data access, in part as a reaction to r
 * O(n) data access patterns are evil and should not be hidden; you as a developer should be able to see query execution clearly in code.
 * The database should not be viewed as a domain state machine; real-world applications often have complex data access patterns and functional behaviors that don't always translate easily into "a collection of entities".
 * Pluggable data providers are cool, but in practice, teams tend to fix themselves on a single RDBMS and focus their skills accordingly. Teaq focuses on integrating SQL Server and doesn't bother with abstracting for different underlying data stores.
+
 On the last point above, the underlying ADO.NET API's do offer some abstractions and these abstractions are used to improve the internal test-ability of the framework. However, there is no design intent to fully support and test for other ADO.NET providers at this time. This might be an interesting area for future contribution.
 
 
