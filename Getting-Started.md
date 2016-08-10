@@ -1,6 +1,6 @@
 ## Getting Started
 
-The _Teaq.Repository_ static class is your entry point to building models and accessing data. In most scenarios, you will care about three members: _Default_, _BuildModel_ and _BuildContext_. _Default_ represents the conventional model, _BuildModel_ provides the ability to define data to DTO mappings when names and data types do not match by convention, and _BuildContext_ provides access to the underlying database.
+The _Teaq.Repository_ static class is your entry point to building models and accessing data. In most scenarios, you will care about three members: _Default_, _BuildModel_ and _BuildContext_. _Default_ represents the conventional model, _BuildModel_ provides the ability to define object mappings when names and data types do not match by convention, and _BuildContext_ provides access to the underlying database.
 
 ### Show Me The Code
 * [Build a simple query](https://gist.github.com/bkjuice/bb033d6e23bfbf9da69237018b903ca4#file-simplecustomeridselect-cs)
