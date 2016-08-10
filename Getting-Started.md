@@ -21,6 +21,7 @@ In most scenarios, you will care about three members: _Default_, _BuildModel_ an
 
 [Insert an entity and get the identity](https://gist.github.com/bkjuice/28ff3d90a1e56a50f63ac2e887c03118#file-insertcustomerexamplewithmodel-cs)
 
+[Update an entity] (https://gist.github.com/bkjuice/b8c3017e8ac1703ec9157dda1b6cc3ed#file-updatecustomer-cs)
 
 
 ###See also: [[Model Definition and Query Building]] 
