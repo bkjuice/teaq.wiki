@@ -1,9 +1,3 @@
-># Teaq is available via NuGet: <https://www.nuget.org/packages/Teaq/> #
-
->If you staying on latest, and will likely upgrade from version 1.4 to 2.0, there are some [[breaking changes]] of which to be aware. The 2.0.1-alpha is available and the release version of the package will be available soon, pending additional performance tuning and functional testing.
-
-***
-
 Teaq offers a means to arbitrarily map .NET classes to relational data. There are 4 distinct layers to the Teaq library that can be used together or independently, depending on your use case:
 
 * [[Getting Started]] - Common scenarios and uses
