@@ -19,6 +19,8 @@ In most scenarios, you will care about three members: _Default_, _BuildModel_ an
 ## EXAMPLES
 [Build a simple query](https://gist.github.com/bkjuice/bb033d6e23bfbf9da69237018b903ca4#file-simplecustomeridselect-cs)
 
+<script src="https://gist.github.com/bkjuice/bb033d6e23bfbf9da69237018b903ca4.js"></script>
+
 [Insert a PONO and Get the Identity](https://gist.github.com/bkjuice/28ff3d90a1e56a50f63ac2e887c03118#file-insertcustomerexamplewithmodel-cs)
 
 
