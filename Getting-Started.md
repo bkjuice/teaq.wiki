@@ -17,6 +17,6 @@ To use Teaq, build PONOs (**P**lain **O**ld .**N**ET **O**bjects) that will be y
 
 You can build a variety of DTO's for any scenario. For example, "_CustomerSearchResult_", "_Customer_" and "_CustomerToInsert_" can be defined according to very different search, read and insert requirements. These classes can collaborate or be completely independent; it is up to you to decide what matters to your application architecture.
 
-###See also: [[Model Definition and Query Building]] 
+#### See also: [[Model Definition and Query Building]] 
 
 [[Home]]
