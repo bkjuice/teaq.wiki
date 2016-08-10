@@ -7,13 +7,10 @@ Once you have imported the Teaq namespace, use the _Repository_ static class as 
 In most scenarios, you will care about three members: _Default_, _BuildModel_ and _BuildContext_. _Default_ and _BuildModel_ represent the ability to define data to DTO mappings, and _BuildContext_ allows access to the underlying database.
 
 ### Show Me The Code
-[Build a simple query](https://gist.github.com/bkjuice/bb033d6e23bfbf9da69237018b903ca4#file-simplecustomeridselect-cs)
-
-[Insert an entity and get the identity](https://gist.github.com/bkjuice/28ff3d90a1e56a50f63ac2e887c03118#file-insertcustomerexamplewithmodel-cs)
-
-[Update an entity] (https://gist.github.com/bkjuice/b8c3017e8ac1703ec9157dda1b6cc3ed#file-updatecustomer-cs)
-
-[Delete an entity] (https://gist.github.com/bkjuice/fa63552ba896fa799683c12022bb626c#file-deletecustomer-cs)
+* [Build a simple query](https://gist.github.com/bkjuice/bb033d6e23bfbf9da69237018b903ca4#file-simplecustomeridselect-cs)
+* [Insert an entity and get the identity](https://gist.github.com/bkjuice/28ff3d90a1e56a50f63ac2e887c03118#file-insertcustomerexamplewithmodel-cs)
+* [Update an entity] (https://gist.github.com/bkjuice/b8c3017e8ac1703ec9157dda1b6cc3ed#file-updatecustomer-cs)
+* [Delete an entity] (https://gist.github.com/bkjuice/fa63552ba896fa799683c12022bb626c#file-deletecustomer-cs)
 
 ### For Consideration
 To use Teaq, build PONOs (**P**lain **O**ld .**N**ET **O**bjects) that will be your [**D**ata **T**ransfer **O**bjects](http://martinfowler.com/eaaCatalog/dataTransferObject.html). These objects:
