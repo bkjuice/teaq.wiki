@@ -13,6 +13,8 @@ In most scenarios, you will care about three members: _Default_, _BuildModel_ an
 
 [Update an entity] (https://gist.github.com/bkjuice/b8c3017e8ac1703ec9157dda1b6cc3ed#file-updatecustomer-cs)
 
+[Delete an entity] (https://gist.github.com/bkjuice/fa63552ba896fa799683c12022bb626c#file-deletecustomer-cs)
+
 ### For Consideration
 To use Teaq, build PONOs (**P**lain **O**ld .**N**ET **O**bjects) that will be your [**D**ata **T**ransfer **O**bjects](http://martinfowler.com/eaaCatalog/dataTransferObject.html). These objects:
  + should be simple classes with public properties that represent the data you wish to use
