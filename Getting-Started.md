@@ -16,6 +16,12 @@ Once you have imported the Teaq namespace, use the _Repository_ static class as 
 
 In most scenarios, you will care about three members: _Default_, _BuildModel_ and _BuildContext_. _Default_ and _BuildModel_ represent the ability to define data to DTO mappings, and _BuildContext_ allows access to the underlying database.
 
-# EXAMPLES COMING SOON
+## EXAMPLES
+[Build a simple query](https://gist.github.com/bkjuice/bb033d6e23bfbf9da69237018b903ca4#file-simplecustomeridselect-cs)
+[Insert a PONO and Get the Identity](https://gist.github.com/bkjuice/28ff3d90a1e56a50f63ac2e887c03118#file-insertcustomerexamplewithmodel-cs)
+
+
+See also: [[Model Definition and Query Building]] 
+
 
 [[Home]]
