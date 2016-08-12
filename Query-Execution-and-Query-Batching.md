@@ -1,5 +1,5 @@
 # UNDER CONSTRUCTION
 
-See 1.x [legacy documentation](https://teaq.codeplex.com/wikipage?title=Model%20Definition%20and%20Query%20Building&referringTitle=Documentation) for usage hints until this page is updated.
+See 1.x [legacy documentation](https://teaq.codeplex.com/wikipage?title=Query%20Execution%20and%20Query%20Batching&referringTitle=Documentation) for usage hints until this page is updated.
 
 [[Home]]
