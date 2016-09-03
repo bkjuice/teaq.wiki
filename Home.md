@@ -15,8 +15,8 @@ See [[Getting Started]] - Common scenarios and uses.
 Teaq expresses design opinions regarding data access, in part as a reaction to real production performance and anti-pattern design issues using Entity Framework (v5):
 
 * Complex queries should be written using SQL. 
-* Object materialization should be fast by default and work by convention
-* Developers should be able to inject rote mapping code for hot path scenarios and still use other areas of the Teaq framework by convention. Performance must be great by default for the majority of data access uses.
+* Object materialization should be fast by default and work by convention. Performance must be great by default for the majority of use cases.
+* Developers should be able to inject rote mapping code for very hot path scenarios and still use other areas of the Teaq framework by convention.
 * Object hierarchies vary by use case and run-time condition and therefore should not be described as a design time problem. Let developers decide the appropriate mix of ORM and in-memory hierarchy logic. To help these use cases, enable developers to batch queries to minimize DB round trips, and expose an API such that multiple result sets are easy to work with.
 * O(n) data access patterns are evil and should not be hidden; you as a developer should be able to see query execution clearly in code.
 * The database should not be viewed as a domain state machine; real-world applications often have complex data access patterns and functional behaviors that don't always translate easily into "a collection of entities".
