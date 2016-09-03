@@ -12,9 +12,7 @@ The entry point for building up a data model is the Repository class, as follows
                 .IsNVarChar(50);
         });
 
-In the above example, _Repository.BuildModel_ is invoked and Action\<IDataModelBuilder\> is passed as the callback for you to configure the types you define in your model. The default schema is "dbo" and the default table name is the type name of the entity, by convention. In many cases, this will not be true, and you can pass the schema name and table name in the _Entity()_ method.
-
-In this callback, to specify a configuration for your type, use the _Entity\<T\>_ method. This method will allow you to chain configuration for your type and its properties using the _Column\<TProperty\>_ method. You can put as many statements in this callback as needed, call any helper methods, ...whatever, this is just another lambda. However, just because you can, don't put extraneous code here, and do keep in mind configuration should only execute once.
+In the above example, _Repository.BuildModel_ is invoked and Action\<IDataModelBuilder\> is passed as the callback for you to configure the types you define in your model. The default schema is "dbo" and the default table name is the type name of the entity, by convention. In many cases, this will not be true, and you can pass the schema name and table name in the _Entity()<T\>_ method. This method will allow you to chain configuration for your type and its properties using the _Column\<TProperty\>_ method. You can put as many statements in this callback as needed, call any helper methods, ...whatever, this is just another lambda. Don't put any unneeded code in this method, however, and do keep in mind configuration should only execute once.
 
 By way of model configuration, you can specify computed columns such as identity and time stamps. You can also designate a column as a concurrency token. For example:
 
