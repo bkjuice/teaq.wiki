@@ -53,6 +53,6 @@ The _IDataHandler{T}_ interface offers a means to inject your own mapping logic 
 
 The Teaq.FastReflection namespace exposes the optimized reflection API’s for general use apart from the rest of the Teaq framework. For more regarding FastReflection, see [[FastReflection]].
 
-NOTE: Dynamic IL generation and use will work in partial trust scenarios, but be careful to only require access to public properties of your DTO classes if they are fully trusted and Teaq is partially trusted. In most cases, this is not an issue. For more information regarding dynamic methods and partial trust, see: [url:https://msdn.microsoft.com/en-us/library/bb384237(v=vs.110).aspx#Using_methods]. 
+NOTE: Dynamic IL generation and use will work in partial trust scenarios, but be careful to only require access to public properties of your DTO classes if they are fully trusted and Teaq is partially trusted. In most cases, this is not an issue. For more information regarding dynamic methods and partial trust, see: <https://msdn.microsoft.com/en-us/library/bb384237(v=vs.110).aspx#Using_methods>. 
 
 [[Home]]
