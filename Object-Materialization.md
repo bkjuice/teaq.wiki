@@ -1,4 +1,4 @@
-Objects are materialized using cached dynamic methods generated via reflection. There is a one time performance hit to reflect a type and generate the dynamic access methods that is amortized over the execution lifetime of the application domain. Once a type is reflected and optimized access methods are generated, value assignment is 3 orders of magnitude faster than normal reflection, but  roughly 1 order of magnitude slower than direct property assignment, due to the internal dictionary look-ups to resolve the cached delegates.
+Objects are materialized using cached dynamic methods generated via reflection. There is a one time performance hit to reflect a type and generate the dynamic access methods that is amortized over the execution lifetime of the application domain. Once a type is reflected and optimized access methods are generated, value assignment is 3 orders of magnitude faster than normal reflection, but  roughly 1 order of magnitude slower than direct property assignment, due to the internal dictionary look-ups to resolve the cached delegates. For the majority of uses, performance of the built in materialization code will never be an issue.
 
 The most direct and simple use of object materialization is found via methods that extend _IDataReader_ with the following signature:
 
@@ -53,6 +53,6 @@ The _IDataHandler{T}_ interface offers a means to inject your own mapping logic 
 
 The Teaq.FastReflection namespace exposes the optimized reflection API’s for general use apart from the rest of the Teaq framework. For more regarding FastReflection, see [[FastReflection]].
 
-NOTE: Dynamic IL generation and use will work in partial trust scenarios, but be careful to only require access to public properties of your DTO classes if they are fully trusted and Teaq is partially trusted. In most cases, this is not an issue. For more information regarding dynamic methods and partial trust, see: <https://msdn.microsoft.com/en-us/library/bb384237(v=vs.110).aspx#Using_methods>. 
+NOTE: Dynamic IL generation and use will work in partial trust scenarios, but be careful to only require access to public properties of your DTO classes if they are fully trusted and Teaq is partially trusted. In most cases, this is not an issue. For more information regarding dynamic methods and partial trust, see: [Using Dynamic Methods in Partial Trust (MSDN)](https://msdn.microsoft.com/en-us/library/bb384237(v=vs.110).aspx#Using_methods). 
 
 [[Home]]
