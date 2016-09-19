@@ -8,7 +8,7 @@ The most direct and simple use of object materialization is found via methods th
             int estimatedRowCount = 64)
         {...
 
-The most simple usage will attempt to match column names to property names on the given type. Columns that don't match property names will be ignored. Just like building a fluent query, you can pass an _IDataModel _instance to naming that does not match by convention. The provided type is expected to have a default constructor and will fail if this is not available. 
+The most simple usage will attempt to match column names to property names on the given type. Columns that don't match property names will be ignored. Just like building a fluent query, you can pass an _IDataModel_ instance to naming that does not match by convention. The provided type is expected to have a default constructor and will fail if this is not available. 
 
 Usage is very simple:
 
