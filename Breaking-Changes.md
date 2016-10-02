@@ -1,6 +1,6 @@
-## Upcoming Teaq version 2.0 Breaking Changes
+## Upcoming Teaq version 2.x Breaking Changes
 
-There is a little refactor pain in the following changes, but this will be worth it, as it will clarify your code and reduce its size, and in some cases, work properly.
+When upgrading from Teaq 1.x, there is a little refactor pain in the following changes, but this will be worth it, as it will clarify your code and reduce its size, and in some cases, work properly.
 
 ### Async Defects Fixed and API corrected
 The underlying handling of async was fundamentally incorrect. This has been fixed such that the asynchronous fetch of data is done using the underlying BCL async capabilities whenever possible. The API shape has been modified such that if you are iterating a batch reader directly, you are now responsible for invoking MoveNext or MoveNextAsync, which will (potentially) round trip to the backing store.
