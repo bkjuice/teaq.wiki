@@ -1,4 +1,4 @@
-## Upcoming Teaq version 2.x Breaking Changes
+## Teaq version 2.x Breaking Changes
 
 When upgrading from Teaq 1.x, there is a little refactor pain in the following changes, but this will be worth it, as it will clarify your code and reduce its size, and in some cases, work properly.
 
@@ -11,7 +11,7 @@ The act of reading from the underlying data reader is no longer asynchronous. If
 If you are using the reader extensions that hang off the _IDbConnection_, these are no longer available. These methods were redundant to the IDataReader extensions, and didn't offer much in the way of user code reduction. If this is too much pain to bear, open an issue requesting these methods be restored and it will likely happen.
 
 ### DataConfiguration is renamed to "Repository"
-The name DataConfiguration is not a good name as it reflects only one aspect of the class responsibility. This class is a facade over underlying repository capabilities, and its purpose is to provide an entry point into your repository. Naming is hard.
+The name DataConfiguration is not a good name as it reflects only one aspect of the class responsibility. This class is a facade over underlying repository capabilities, and its purpose is to provide an entry point into your repository. To create an access point to the underlying DB, now use _Repository.BuildContext(...)_.
 
 ### IDataModel is more visible
 The _IDataModel_ interface is now found in the Teaq root namespace as it is often used in declarations. This is most likely non-breaking for the majority of code that is written with imported namespaces.
@@ -52,3 +52,7 @@ Also, if you pass a _QueryCommand_ instance built using an _IDataModel_ instance
 ### Simplified Entry into Fast Reflection Types
 You can now access the Fast Reflection types using myType.GetTypeDescription(...). The use of _RuntimeTypeHandle_ is removed. This was a well intended optimization that didn't measure up after several rounds of profiling. Using _System.Type_ is more direct.
 
+## Additional Changes to Dusty Corners
+For batching of query commands mapped to handler lambdas, the _DataBatchProcessor_ class is now named _BatchProcessor_ for brevity. "Data" as a prefix in this context is slightly less useful than Hungarian Notation. Prefer this class for batching of queries and corresponding handler methods.
+
+When using the lower level _BatchContext_ API to iterate batched query results, you will now use the _Repository.BuildBatchReader(...)_ method (FKA _DataConfiguration.BuildBatchReaderContext_). The returned interface is now named _IBatchReader_, from _IBatchReaderContext_ (you may not see any code ripple with this particular change if using 'var'). When moving to the next result in a multiple result set, the myContext.NextReaderResult() method is now: myContext.NextResult();
